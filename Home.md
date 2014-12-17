@@ -1,4 +1,4 @@
 # generator-aspnet
 
-* [How to contribute](how-to-contribute)
-* [How to publish changes](how-to-publish-changes)
+* [How to contribute](How-to-Contribute)
+* [How to publish changes](How-to-Publish-Changes)
