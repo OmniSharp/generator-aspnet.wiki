@@ -1,4 +1,9 @@
-# generator-aspnet
+## generator-aspnet
+Welcome to the project wiki for `generator-aspnet`! The `generator-aspnet` is a generator for [yo](http://yeoman.io/), a command-line scaffolding system built on [node.js](http://nodejs.org/). 
 
-* [How to contribute](How-to-Contribute)
-* [How to publish changes](How-to-Publish-Changes)
+With this generator, it's possible to scaffold projects and files for ASP.Net vNext on Windows, Mac OS X, and Linux -- streamlining development of .net projects with your favorite text editors.
+
+If you'd like to contribute to this project, please take a few moments to review the guidelines outlined in the following articles:
+
+* [How to Contribute](How-to-Contribute)
+* [How to Publish Changes](How-to-Publish-Changes)
