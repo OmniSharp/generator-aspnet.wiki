@@ -5,10 +5,13 @@ Contributing is easy. Follow the steps below.
 1. One of the contributors will comment back and eventually assign the item to you
 
 ### How to update the yeoman generator
-The code for the yeoman generator is located at [index.js](https://github.com/ligershark/generator-aspnet/blob/master/app/index.js). If you need to make changes to that make them in a feature branch and send changes in a PR to the ```master``` branch. A contributor will comment back and eventually merge the changes. On release these changes will be merged to the ```release``` branch and the npm package will be updated.
+The code for the yeoman generator is located at [index.js](https://github.com/OmniSharp/generator-aspnet/blob/master/app/index.js). If you need to make changes to that make them in a feature branch and send changes in a PR to the ```master``` branch. A contributor will comment back and eventually merge the changes. On release these changes will be merged to the ```release``` branch and the npm package will be updated.
 
 ### How to make changes to the templates
-The template content is located at [aspnet_vnext_samples](https://github.com/ligershark/aspnet_vnext_samples). You'll need to fork that and clone it locally.
+The templates are stored in the /samples directory.
+
+### Tests
+If you make changes or additions to the generator, make sure that the existing tests in the `/tests` directory are also edited OR new tests are added to cover the new functionality and the tests pass.
 
 You should make changes in a new feature branch and test them locally. When testing locally if you run the samples from the source directory make sure not to check in any files which are not needed. All files in the repo will be created in the project when the generator is used. Because of this you should not check in files like ```.gitignore```.
 
