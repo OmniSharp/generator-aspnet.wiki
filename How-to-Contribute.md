@@ -1,6 +1,6 @@
 Contributing is easy. Follow the steps below.
 
-1. Find an issue to fix on the [issues page](https://github.com/ligershark/generator-aspnet/issues). If you have an idea that's not listed go ahead and create a new issue to discuss it.
+1. Find an issue to fix on the [issues page](https://github.com/OmniSharp/generator-aspnet/issues). If you have an idea that's not listed go ahead and create a new issue to discuss it.
 1. Comment on the issue that you're interested in taking ownership of. Include details of your proposed changes.
 1. One of the contributors will comment back and eventually assign the item to you
 
