@@ -4,6 +4,7 @@ With this generator, it's possible to scaffold projects and files for ASP.Net vN
 
 If you'd like to contribute to this project, please take a few moments to review the guidelines outlined in the following articles:
 
+* [Goals and structure of related generators](goals-and-related-generators)
 * [How to Contribute](How-to-Contribute)
 * [How to try local changes](how-to-try-local-changes)
 * [How to run test cases locally](how-to-run-test-cases-locally)
