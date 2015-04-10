@@ -12,3 +12,5 @@ If you'd like to contribute to this project, please take a few moments to review
 
 ## Related generators
  - [generator-csharp](https://github.com/OmniSharp/generator-csharp) - These generators can be used to create C# projects and files similar to what can be created in Visual Studio
+
+- [generator-aspnet-xtianus](https://github.com/xtianus79/generator-aspnet) - is an extension of OmniSharp/generator-aspnet that comes with a special Foundation 5 SASS/SCSS framework ready out of the box with wiredep & other grunt tasks for advanced front-end development.
