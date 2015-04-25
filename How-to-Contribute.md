@@ -16,3 +16,12 @@ If you make changes or additions to the generator, make sure that the existing t
 You should make changes in a new feature branch and test them locally. When testing locally if you run the samples from the source directory make sure not to check in any files which are not needed. All files in the repo will be created in the project when the generator is used. Because of this you should not check in files like ```.gitignore```.
 
 When your changes are in good shape submit a PR and reference the issue that it relates to. One of the contributors will comment on the PR/issue and eventually merge it.
+
+### Code style
+The project repository contains configuration files to maintain consistent code styles in source code. At the moment source code styles are not enforced but you are welcome to use them and help us to avoid merge or rebase conflicts.
+
+You are advised to use your code editor of choice feature to apply code style formatting and use EditorConfig project extension within your editor:
+
+[http://editorconfig.org/](http://editorconfig.org/)
+
+The JavaScript source code for generator can be linted with JSHint extension and you are welcome to lint existing and new code according to project settings.
