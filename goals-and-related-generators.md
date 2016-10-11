@@ -2,7 +2,7 @@ High level goals of `generator-aspnet`
 
  - Provide a first class experience to command line users to get started with new projects and files for ASP.NET 5
  - Ship a new version on the same day as ASP.NET Core runtime builds are released
- - Enable the community to drive changes in ASP.NET 5 Visual Studio templates
+ - Enable the community to drive changes in ASP.NET Core Visual Studio templates
 
 We believe that the ```generator-aspnet``` generators should provide the _equivalent experience_ as to what is available in Visual Studio 2015. That way users can be sure that when they start with ```generator-aspnet``` that they are getting high quality templates and can share with Visual Studio users in a seamless fashion. Also users of both Visual Studio and yo aspnet should be able to follow the same tutorials.
 
