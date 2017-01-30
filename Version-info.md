@@ -1,4 +1,4 @@
-.NET Core is transitioning from *project.json* and *.xproj* to the standard *.csproj* format. There are two aspects here; the .NET Core runtime version and the project model. These are relatively independent. In the table below you'll find the *generator-aspnet* version and the associated projects that are getting generated. For new projects it's recommended that you use the *.csproj* based approach since that is going to be the future of .NET Core.
+.NET Core is transitioning from *project.json* and *.xproj* to the *.csproj* format. There are two relatively independent aspects here; the .NET Core runtime version and the project model. The table below lists the *generator-aspnet* version and the associated projects that are generated. For new projects, it's recommended that you use  *.csproj*  since that is the future of .NET Core.
 
 
 | generator-aspnet version       | .NET Core Version            |
